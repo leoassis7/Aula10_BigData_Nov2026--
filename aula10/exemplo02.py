@@ -1,3 +1,6 @@
+import random # Números aleatórios
+import subprocess
+
 def dobro(a ):
     resultado = 2 * a
     # print(resultado)
@@ -17,8 +20,11 @@ def quadrado(a ):
 # num2 = 9
 # soma(num1, num2)
 
+subprocess.run('cls', shell=True)
+num1 = random.randint(1, 100)
 
-num1 = float(input('Informe o número: '))
+print(f'Número {num1} ')
+
 
 print("""
 [2] - Dobro
